@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A modern, responsive login page">
+  <title>Sign in | Northstar</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="login-shell">
+    <section class="brand-panel" aria-label="Northstar introduction">
+      <div class="brand-mark" aria-hidden="true">N</div>
+      <p class="eyebrow">Welcome to Northstar</p>
+      <h1>Make space for what matters.</h1>
+      <p class="brand-copy">A calmer, clearer way to bring your ideas, people, and work together.</p>
+      <div class="brand-orbit orbit-one" aria-hidden="true"></div>
+      <div class="brand-orbit orbit-two" aria-hidden="true"></div>
+    </section>
+
+    <section class="form-panel" aria-labelledby="login-heading">
+      <div class="form-container">
+        <div class="mobile-brand" aria-hidden="true"><span class="brand-mark">N</span> Northstar</div>
+        <p class="eyebrow">Good to see you</p>
+        <h2 id="login-heading">Sign in to your account</h2>
+        <p class="form-intro">Enter your details to continue.</p>
+
+        <form id="login-form" novalidate>
+          <div class="field-group">
+            <label for="username">Username</label>
+            <div class="input-wrap">
+              <span class="input-icon" aria-hidden="true">@</span>
+              <input id="username" name="username" type="text" autocomplete="username" placeholder="you@example.com" required>
+            </div>
+            <p class="error-message" id="username-error" role="alert"></p>
+          </div>
+
+          <div class="field-group">
+            <div class="label-row">
+              <label for="password">Password</label>
+              <a href="#" class="forgot-link" id="forgot-password">Forgot password?</a>
+            </div>
+            <div class="input-wrap">
+              <span class="input-icon" aria-hidden="true">&bull;</span>
+              <input id="password" name="password" type="password" autocomplete="current-password" placeholder="Enter your password" required minlength="8">
+              <button class="password-toggle" id="password-toggle" type="button" aria-label="Show password" aria-pressed="false">Show</button>
+            </div>
+            <p class="error-message" id="password-error" role="alert"></p>
+          </div>
+
+          <label class="remember-row" for="remember-me">
+            <input id="remember-me" name="remember-me" type="checkbox">
+            <span class="custom-checkbox" aria-hidden="true"></span>
+            <span>Remember me</span>
+          </label>
+
+          <button class="submit-button" type="submit">Sign In <span aria-hidden="true">&rarr;</span></button>
+          <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+        </form>
+
+        <p class="signup-prompt">Don't have an account? <a href="#" id="signup-link">Sign Up</a></p>
+      </div>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
